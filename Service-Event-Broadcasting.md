@@ -12,3 +12,5 @@ These events are sent over a **topic exchange** with the routing key - **<servic
 + Subscribe to all pub-repo events: pub-repo.*.*
 + Subscribe to a single repository's events: pub-repo.i8f67.*
 + Subscribe to only added events across all pub-repo instances: pub-repo.*.added
+
+![](https://ibb.co/cF6Q3J)
